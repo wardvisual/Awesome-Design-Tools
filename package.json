@@ -7,7 +7,7 @@
     "doc": "docs"
   },
   "scripts": {
-    "dev": "PRODUCTION=false node index.js",
+    "dev": "node init && PRODUCTION=false node index.js",
     "production": "PRODUCTION=true node index.js"
   },
   "repository": {
